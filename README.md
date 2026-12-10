@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./1468447822062ARTICLE2.webp" width="460" alt="">
+  <img src="./7698427be2335e6aac92c1de10a7a196.png" width="460" alt="">
 </p>
 
 <h3 align="center"><samp>dvnieli</samp></h3>
