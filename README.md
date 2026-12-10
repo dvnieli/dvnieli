@@ -1,18 +1,14 @@
-<p><img src="https://github.com/dvnieli/dvnieli/blob/main/1468447822062ARTICLE2.webp"></p>
-<h2>Security Researcher</h2>
-<p>Currently studying at TU Vienna</p>
-<p>Check out my <a href="https://dvnieli.github.io/">blog</a></p>
-<!--
-**dvnieli/dvnieli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="./1468447822062ARTICLE2.webp" width="460" alt="">
+</p>
 
-Here are some ideas to get you started:
+<h3 align="center"><samp>dvnieli</samp></h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <strong>Security researcher</strong><br>
+  Studying at TU Vienna
+</p>
+
+<p align="center">
+  <a href="https://dvnieli.github.io/">Read my blog ↗</a>
+</p>
