@@ -1,4 +1,4 @@
-<p><img src="https://github.com/dvnieli/dvnieli/blob/main/7698427be2335e6aac92c1de10a7a196.png"></p>
+<p><img src="https://github.com/dvnieli/dvnieli/blob/main/1468447822062ARTICLE2.webp"></p>
 <h2>Security Researcher</h2>
 <p>Currently studying at TU Vienna</p>
 <p>Check out my <a href="https://dvnieli.github.io/">blog</a></p>
